@@ -1,14 +1,14 @@
-Main Goal: 
+# Main Goal: 
 
 Database for people of the holocaust and their attributes with a UI to interact with the data for research and educational purposes 
 
 
-MVP Requirements ("shall") - Non-functional  
+## MVP Requirements ("shall") - Non-functional  
 * Shall only include information from the USHMM Encyclopedia of Camps and Ghettos  
 * Interpreter shall be tested on at least 15% of the people in the ECG 
 
 
-MVP Requirements ("shall") - Functional  
+## MVP Requirements ("shall") - Functional  
 
 Frontend shall... 
 * Have a people directory page that lists all the people in the ECG 
@@ -31,13 +31,13 @@ Database shall...
 * Accessible by only those with proper access – senior design team, USHMM 
 
 
-Feature Requirements ("should") - Non-functional 
+## Feature Requirements ("should") - Non-functional 
 
 * Frontend should be user-friendly 
     * Should be tested with history professors/researchers 
 
 
-Feature Requirements ("should") - Functional 
+## Feature Requirements ("should") - Functional 
 
 Frontend should... 
 * Have a place page for each page that includes a pin point on the map 
