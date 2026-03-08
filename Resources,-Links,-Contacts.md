@@ -1,16 +1,16 @@
 # General
 * [Digital ECG](https://muse.jhu.edu/encyclopedia/ushmm)
-* System Lab Computer: argolis (white listed for scraping)
 * [UML Models](https://miro.com/app/board/uXjVJARJJUs=/?share_link_id=355083844824)
 * [Architecture](https://miro.com/app/board/uXjVJwnuJ7o=/?share_link_id=490289264267)
 
-## Project Tools
+# Project Tools
 * [Requests Library](https://pypi.org/project/requests/)
 * [Beautiful Soup 4](https://beautiful-soup-4.readthedocs.io/en/latest/)
 * [lxml](https://lxml.de/)
 * [NLTK](https://www.nltk.org/)
 * [PostgreSQL](https://www.postgresql.org/docs/current/)
 * [Psycopg](https://www.psycopg.org/docs/)
+* System Lab Computer: argolis (white listed for scraping)
  
 
 # Senior Design Resources
