@@ -1,7 +1,8 @@
-USHMM:
+General:
 * [Digital ECG](https://muse.jhu.edu/encyclopedia/ushmm)
-
-System Lab Computer: argolis (white listed for scraping)
+* System Lab Computer: argolis (white listed for scraping)
+* [UML Models](https://miro.com/app/board/uXjVJARJJUs=/?share_link_id=355083844824)
+* [Architecture](https://miro.com/app/board/uXjVJwnuJ7o=/?share_link_id=490289264267)
 
 Senior Design Class:
 * [Class Schedule](https://docs.google.com/spreadsheets/d/1ySAzlifqu5sdMWu3if4RcBuDmRgoLTRbxv0psURPwk4/edit?gid=0#gid=0)
