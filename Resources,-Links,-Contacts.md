@@ -27,5 +27,5 @@
 * Dr. Lisa Leff: [lleff@ushmm.org](mailto:lleff@ushmm.org) 
  
 ## Bader
-
- 
+* Frank Cumberbatch: [frank@bader.org](mailto:frank@bader.org)
+* Claudia Martinez: [claudia@bader.org](mailto:claudia@bader.org)
