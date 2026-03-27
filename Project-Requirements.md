@@ -44,6 +44,7 @@ Frontend should...
 * Have a person page for each person that includes a map with associated locations 
 * Have time frames associated with each location for each person 
 * Have a map where marker color changes based on the amount of impacted people from the ECG in that area, such that severity of clusters is measurable 
+* Have a map where camps appear and disappear based on a interactive timeline control
 
 Backend should... 
 * Have an interpreter that finds attributes of people (role, title, etc.) 
