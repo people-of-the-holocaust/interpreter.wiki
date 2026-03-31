@@ -21,9 +21,10 @@ Frontend shall...
 
 Backend shall... 
 * Communicate with database via psycopg2 to input and organize people and place data 
-* Have a basic interpreter that finds associations between people, places, and time periods 
-* Store connections between ECG text and people using a tree structure 
-* Organize raw data into digestible chunks for each person/place, consumable on the frontend 
+* Have a basic interpreter that finds associations between people and places 
+* Store connections between ECG text and people 
+* Identify key sentences - sentences that mention a person
+* Convert each key sentence into an activity/action that can be displayed on the frontend
 
 Database shall... 
 * Have three tables – people table, activity table, place table – connected via keys 
@@ -48,7 +49,7 @@ Frontend should...
 
 Backend should... 
 * Have an interpreter that finds attributes of people (role, title, etc.) 
-* Have an algorithm to organize future volumes of the Encyclopedia 
+* Have an algorithm that can expand to future volumes of the Encyclopedia 
 
 Database should... 
 * Hold all of the data about people in relation to attributes 
